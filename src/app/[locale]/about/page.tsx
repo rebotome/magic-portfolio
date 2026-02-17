@@ -163,7 +163,7 @@ export default function About(
                                 </Flex>
                                 <Flex
                                     paddingX="8">
-                                    Schedule a call
+                                    {t("about.scheduleCall")}
                                 </Flex>
                                 <IconButton
                                     href={about.calendar.link}
